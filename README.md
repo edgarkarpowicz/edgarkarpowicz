@@ -1,92 +1,100 @@
-<h1 align="center">
+<div align="center">
   <img src="https://github.com/edgarkarpowicz/edgarkarpowicz/blob/33d96929a368053da85caa4a7349f4740897c66e/github-header-banner.png" alt="Edgar Karpowicz" />
-</h1>
 
-## 👋 Hi there!
-I’m **Edgar Karpowicz**, a **Software Engineer** from Argentina, currently working as a **Full-Stack Developer**.  
-I’m passionate about creating complete solutions across **mobile, desktop, and back-end systems**, and always eager to **learn, collaborate, and grow**. 🚀
+  <h3>Full-Stack Software Engineer · Cloud Architecture (AWS & Azure) · Applied AI</h3>
 
-My GitHub showcases a diverse range of **projects and academic work**, including both **self-made** and **university-based** repositories — spanning **Haskell, CLIPS, Prolog, C++, C#, Python**, and modern **full-stack web and mobile applications**.  
-
-I also have **hands-on experience with Cloud Computing platforms** such as **AWS**, **Microsoft Azure**, and **Google Cloud Platform (GCP)** — focusing on scalable, high-performance deployments and DevOps practices.
+  <p>
+    <a href="https://www.linkedin.com/in/edgarkarpowicz/">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:edgarkarpowicz@live.com">
+      <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/edgarkarpowicz">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
+</div>
 
 ---
 
-## 🧠 Tech Stack & Tools
+## 👋 About Me
 
-### 💻 Programming Languages
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Haskell](https://img.shields.io/badge/Haskell-5D4F85?logo=haskell&logoColor=white)
-![Prolog](https://img.shields.io/badge/Prolog-E61B23?logo=swipl&logoColor=white)
-![CLIPS](https://img.shields.io/badge/CLIPS-3E7BB6?logo=clips&logoColor=white)
+I’m **Edgar Karpowicz**, a Software Engineer from Córdoba, Argentina (**Universidad Blas Pascal**), focused on designing and shipping production software across **web, mobile, desktop, and serverless cloud**.
 
-### ⚙️ Frameworks & Libraries
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+---
 
-### ☁️ Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoft-azure&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+## 🛠️ Tech Stack & Tools
 
-### 🧰 Backend & Tools
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?logo=visual-studio-code&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?logo=visual-studio&logoColor=white)
-![QT](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white)
-![NetBeans](https://img.shields.io/badge/NetBeansIDE-1B6AC6.svg?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white)
-![Android Studio](https://img.shields.io/badge/android%20studio-346ac1?style=for-the-badge&logo=android%20studio&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?logo=pycharm&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+### 💻 Languages
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### ⚙️ Frameworks & Frontend
+![.NET](https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+
+### ☁️ Cloud, Databases & DevOps
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+### 🤖 AI-Accelerated Workflow & QA
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 
 ---
 
-## 🌍 Languages
-- 🇪🇸 **Spanish** (Native)  
-- 🇬🇧 **English** (Advanced – Exchange Program Experience)  
-- 🇧🇷 **Portuguese** (Currently Learning)
+## 🏅 Certifications & Languages
+
+| Certifications & Education | Languages |
+| :--- | :--- |
+| ☁️ **AWS Cloud Practitioner Essentials** *(AWS, 2026)* | 🇦🇷 **Spanish** — Native |
+| ⚡ **Introduction to Amazon DynamoDB** *(AWS, 2025)* | 🇺🇸 **English** — C2 Bilingual *(US Exchange, Honors)* |
+| 🎓 **B.S. in Software Engineering** *(UBP, 2022–2026)* | 🇧🇷 **Portuguese** — Basic / Learning |
 
 ---
 
 ## 📊 GitHub Stats
-<picture>
-  <source srcset="https://github-readme-stats.vercel.app/api?username=edgarkarpowicz&show_icons=true&theme=dark" media="(prefers-color-scheme: dark)">
-  <source srcset="https://github-readme-stats.vercel.app/api?username=edgarkarpowicz&show_icons=true&theme=default" media="(prefers-color-scheme: light)">
-  <img src="https://github-readme-stats.vercel.app/api?username=edgarkarpowicz&show_icons=true&theme=default" alt="GitHub Stats" />
-</picture>
 
-<picture>
-  <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=edgarkarpowicz&layout=compact&langs_count=8&theme=dark" media="(prefers-color-scheme: dark)">
-  <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=edgarkarpowicz&layout=compact&langs_count=8&theme=default" media="(prefers-color-scheme: light)">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edgarkarpowicz&layout=compact&langs_count=8&theme=default" alt="Top Languages" />
-</picture>
-
----
-
-## 🤝 Let’s Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edgar-karpowicz-045372330/)  
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:edgarkarpowicz@gmail.com)  
-[![Outlook](https://img.shields.io/badge/Outlook-0078D4?logo=microsoft-outlook&logoColor=white)](mailto:edgarkarpowicz@live.com)
+<div align="center">
+  <picture>
+    <source srcset="https://github-readme-stats.vercel.app/api?username=edgarkarpowicz&show_icons=true&theme=tokyonight&hide_border=true" media="(prefers-color-scheme: dark)">
+    <source srcset="https://github-readme-stats.vercel.app/api?username=edgarkarpowicz&show_icons=true&theme=default&hide_border=true" media="(prefers-color-scheme: light)">
+    <img src="https://github-readme-stats.vercel.app/api?username=edgarkarpowicz&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=edgarkarpowicz&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" media="(prefers-color-scheme: dark)">
+    <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=edgarkarpowicz&layout=compact&langs_count=8&theme=default&hide_border=true" media="(prefers-color-scheme: light)">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edgarkarpowicz&layout=compact&langs_count=8&theme=default&hide_border=true" alt="Top Languages" />
+  </picture>
+</div>
 
 ---
 
-Always open to **collaborative opportunities**, **new challenges**, and **growth-driven environments**.  
-Let’s connect and build something great together! ✨
+<div align="center">
+  <i>Always open to building scalable systems, exploring applied AI, and collaborating with high-impact engineering teams.</i>
+</div>
