@@ -82,19 +82,13 @@ I’m **Edgar Karpowicz**, a Software Engineer from Córdoba, Argentina (**Unive
 
 <div align="center">
   <picture>
-    <source srcset="https://github-readme-stats.vercel.app/api?username=edgarkarpowicz&show_icons=true&theme=tokyonight&hide_border=true" media="(prefers-color-scheme: dark)">
-    <source srcset="https://github-readme-stats.vercel.app/api?username=edgarkarpowicz&show_icons=true&theme=default&hide_border=true" media="(prefers-color-scheme: light)">
-    <img src="https://github-readme-stats.vercel.app/api?username=edgarkarpowicz&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
+    <source srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=edgarkarpowicz&theme=tokyonight" media="(prefers-color-scheme: dark)">
+    <source srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=edgarkarpowicz&theme=default" media="(prefers-color-scheme: light)">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=edgarkarpowicz&theme=default" alt="GitHub Stats" />
   </picture>
   <picture>
-    <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=edgarkarpowicz&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" media="(prefers-color-scheme: dark)">
-    <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=edgarkarpowicz&layout=compact&langs_count=8&theme=default&hide_border=true" media="(prefers-color-scheme: light)">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edgarkarpowicz&layout=compact&langs_count=8&theme=default&hide_border=true" alt="Top Languages" />
+    <source srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=edgarkarpowicz&theme=tokyonight" media="(prefers-color-scheme: dark)">
+    <source srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=edgarkarpowicz&theme=default" media="(prefers-color-scheme: light)">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=edgarkarpowicz&theme=default" alt="Top Languages" />
   </picture>
-</div>
-
----
-
-<div align="center">
-  <i>Always open to building scalable systems, exploring applied AI, and collaborating with high-impact engineering teams.</i>
 </div>
